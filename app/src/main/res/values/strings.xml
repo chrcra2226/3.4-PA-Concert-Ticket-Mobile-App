@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Christopher Crayton - Ticket Hub</string>
+    <string name="txtTitle">Concert Ticket Hub</string>
+    <string name="imgDescription">Payment Image</string>
+    <string name="btnPayment">Calculate Price</string>
+    <string name="hint">Enter Desired Amount</string>
+    <string-array name="strarr_festival">
+        <item>Pop Music Festival</item>
+        <item>Jazz Music Festival</item>
+        <item>Country Music Festival</item>
+    </string-array>
+</resources>
